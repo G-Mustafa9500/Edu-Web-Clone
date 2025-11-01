@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTopia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .main-navbar {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            border: 1px solid rgb(216, 216, 216);
+            font-family: sans-serif, system-ui, ARIAL;
+            background-color: orangered;
+        }
+
+        .logo {
+            padding-left: 24px;
+            padding-top: 10px;
+            font-size: 55px;
+            font-family: 'Times New Roman';
+            color: white;
+
+        }
+
+        .logo p sub {
+            margin-top: -17px;
+            font-size: 55px;
+        }
+
+        .linka {
+            padding: 33px;
+            font-size: 15px;
+            display: flex;
+            margin-left: 50PX;
+            margin-top: 2PX;
+        }
+
+        .linka details:hover {
+            /* box-shadow: 1px 3px 7px 1px rgba(0, 0, 0, 0.3); */
+            border: #ccc;
+            transition: 0.6s;
+        }
+
+        .linka details {
+            /* box-shadow: 1px 3px 7px 1px rgba(0, 0, 0, 0.3); */
+            transition: 0.6s;
+            padding: 5px;
+            margin-top: -4px;
+            color: white;
+            font-size: 20px;
+            text-transform: uppercase;
+
+        }
+
+        .linka option {
+            background-color: rgb(255, 255, 255);
+            box-shadow: 1px 3px 7px 1px rgba(0, 0, 0, 0.3);
+            font-size: 20px;
+            color: rgb(71, 71, 71);
+            padding-top: 15px;
+            padding-bottom: 10px;
+            padding-left: 25px;
+            padding-right: 40px;
+            transition: 0.6s;
+        }
+
+        .a {
+            margin-left: 25px;
+            font-family: sans-serif, system-ui, ARIAL, ;
+            font-size: 20px;
+        }
+
+        .a a {
+            padding: 20px;
+            text-decoration: none;
+            padding-top: 3PX;
+            font-family: sans-serif, system-ui, ARIAL, ;
+            color: rgb(255, 255, 255);
+            font-size: 20px;
+            text-transform: uppercase;
+        }
+
+        .main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+        }
+
+        .blog {
+            border: 1px solid #ccc;
+            width: 700px;
+            padding: 10px;
+            font-family: sans-serif;
+        }
+
+        .blog h4 {
+            text-align: start;
+            color: orangered;
+            font-weight: bold;
+            font-size: 18px;
+            padding-top: 19px;
+            font-family: sans-serif;
+        }
+
+        .blog h1 {
+            margin-top: -10px;
+        }
+
+        .blog p {
+            color: #5c5c5c;
+            font-size: 25px;
+        }
+
+        .blog h3 {
+            margin-top: 40px;
+        }
+
+        .blog h3 span {
+            color: rgb(72, 142, 255);
+        }
+
+        #date {
+            color: #9c9c9c;
+            font-size: 17px;
+            padding-top: 10px;
+        }
+
+        .blog img {
+            width: 695px;
+            margin-left: 2px;
+            margin-top: 20px;
+        }
+
+        #blog-text {
+            font-size: 21px;
+            color: #333333;
+            line-height: 1.5;
+        }
+
+        #blog-text span {
+            color: RGB(0, 167, 225);
+        }
+
+        #bl {
+            color: #000000 !important;
+            font-size: 25px;
+            font-weight: bold;
+            font-family: arial, verdana, sans-serif;
+            letter-spacing: .8px;
+
+        }
+
+        .imager {
+            border: 5px solid rgb(79, 210, 255);
+            height: 200px;
+            width: 690px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            display: flex;
+
+        }
+
+        .imager img {
+            width: 237px;
+            height: 200px;
+            margin-top: -3px;
+        }
+
+        .imager p {
+            font-size: 16px;
+            color: #000000;
+        }
+
+        #text {
+            color: #000000;
+            font-size: 21px;
+            font-weight: bolder;
+
+        }
+
+        .intext {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+
+        }
+
+        .intext p {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-navbar">
+        <section class="logo">
+            <p>edu<sub>T</sub>opia</p>
+        </section>
+        <section class="links">
+            <div class="linka">
+                <details>
+                    <summary>Topic</summary>
+                    <option href="">Assessemnet</option>
+                    <option href="">Integrated Studies</option>
+                    <option href="">Project-Based Learning </option>
+                    <option href="">Social And Emotional Learning</option>
+                    <option href="">Professional Learning</option>
+                    <option href="">Watches</option>
+                </details>
+
+                <div class="a">
+                    <a href="">VIDEOS</a>
+                    <a href="">Ask & Answer</a>
+                    <a href="">Sign up</a>
+                    <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        <div class="blog">
+            <h4>Social & Emotional Learning (SEL)</h4> <br>
+            <h1>A 3-Step Framework for Teaching Students How to Apologize</h1>
+            <p>Teachers can help learners understand the importance of taking responsibility for their actions and
+                repairing relationships with their peers.</p>
+            <h3>By <span>Jorge Valenzuela</span></h3>
+            <p id="date">September 5, 2025</p>
+            <img src="hero_blog_SEL_iSpot_a1618ir2900_Brian-Stauffer.webp" alt="">
+            <p id="blog-text">
+                My instructional coaching work takes me into classrooms alongside school leaders, and we’re seeing a
+                pattern of disconnect in relationships between students. Many children in the early grades and middle
+                school don’t come to school fluent in maintaining appropriate boundaries or in repairing relationships
+                after hurting a peer’s feelings. Whether harm is caused intentionally or by accident, <span>explicitly
+                    teaching </span>students a concrete way to apologize gives them a tool to mend relationships,
+                improve classroom culture, and continue learning. <br>
+                <br>
+                <span id="bl">Plant Seeds That Bloom Over Time</span><br>
+                Some of the teachers I work with express the idea that certain students aren’t interested in learning
+                how to apologize or practice other critical life skills. I remind them that our role is to keep planting
+                seeds—providing students with the proper guidance even if it doesn’t seem like it’s making a difference
+                yet. Exposure to critical life lessons is crucial, even if adolescents aren’t able to apply them
+                immediately. Recent work from the <span>UCLA Center for the Developing Adolescent</span> supports this
+                point. <br>
+                <br>
+                Skills like responsible decision-making and impulse control may strengthen later as the brain’s
+                <span>prefrontal cortex</span> matures with practice and time. The prefrontal cortex continues
+                developing into early adulthood and is responsible for <span>executive functions</span> such as
+                higher-order cognition, impulse control, and connecting actions to consequences. <br>
+                <br>
+                To make real-world connections with the research, I’ll share my personal experience. As a young teen, I
+                often said yes to adults’ advice and then would do exactly what I wanted. Because the seeds of their
+                good counsel had been planted, they later came to mind and bloomed as I matured. Many educators
+                recognize similar moments in their own journeys and see the importance of teaching students critical
+                life skills even if the full impact isn’t immediate. <br>
+            </p>
+            <div class="imager">
+                <img src="charts.png" alt="">
+                <div class="intext">
+                    <p id="text">We Read the Research (Again!)</p>
+                    <p>Our editors are always diving deep to find the most impactful <br> education research. To see
+                        what really works, subscribe to <br>our monthly newsletter, <i>The Research Is In</i>.</p>
+                </div>
+            </div>
+            <p>
+                Why Teaching about APOLOGies Belongs on Teachers’ Radar
+                Multiple research studies have shown that social and emotional learning lessons are linked to
+                improvements in student behavior, positive school climate, and measurable gains in academic learning.
+                Additionally, when apologies are done right, they have the power to mend relationships. Psychiatrist
+                Aaron Lazare’s research in On Apology shows that effective apologies show sincere remorse, ownership of
+                the harm caused, and an offer to make things right.
+
+                Young children can learn how to apologize effectively. Elementary-age students can make amends by naming
+                the harm caused, which leads to forgiveness and reengaging with classmates. As they grow, learning how
+                to make effective apologies can help children move beyond offering apologies as a reflex to
+                understanding and implementing the action of accepting responsibility.
+
+                Implementing a simple apology routine can help reduce conflicts, mend student relationships, and protect
+                your instructional time. Here’s how.
+
+                Understanding the Three-Step Student Apology
+                Using simplified kid language, a three-step student apology follows the same framework that I use in my
+                coaching work with adults. Frameworks are powerful for young children because they give them an
+                easy-to-remember, reusable recipe. Be sure to tell them that.
+
+                1. Remorse: “I’m sorry for…”
+
+                Here, students should explain what they did and how it affected someone else.
+
+                Sentence stems: “I’m sorry for cutting in front of you in line and for hurting your feelings.” “I’m
+                sorry for leaving you out of our game on the playground and making you feel left out.”
+
+                2. Ownership: “It’s my fault…”
+
+                Here, it’s essential for students to own their actions and not make excuses for them. Explain that doing
+                so often adds insult to injury.
+
+                Sentence stems: “It’s my fault because I wanted to go first and I didn’t consider your feelings.” “It’s
+                my fault you were left out of the game because I made the choice not to include everyone.”
+
+                3. Repair: “How can I make this right for you?”
+
+                Here, students can learn how to offer repair by making suggestions and then follow through to make
+                things right. They should also be open to what their affected peer would like the repair to be.
+
+                Sentence stems: “How can I make this right for you?” “Would allowing you to go in front of me in line
+                next time help?” “Would selecting you to be on my team next time or having you be a team captain help?
+
+                Liken these three parts of the apology to a triangle—removing any of the sides creates a collapse.
+                Children should be made aware that their actions and words either build someone up or tear someone down.
+
+                Teach the Framework in a 20-Minute Lesson
+                Here’s an idea for teaching the three steps to your entire class or a group of students. The amount of
+                time can be adjusted according to your context. Plan for about 20 minutes, but maintain flexibility to
+                extend or shorten the time based on student engagement.
+
+                1. Remorse: Explain why apologies are necessary for maintaining positive relationships.
+
+                Say: “We all make mistakes. In our class, we fix them together by giving and receiving apologies
+                effectively.”
+
+                Briefly model weak apologies (“Sorry if I hurt your feelings but…”) and the three-step apology (Remorse
+                + Ownership + Repair = Better Relationships). Ask students which apology they would like to receive and
+                why.
+
+                2. Ownership: Post an anchor chart.
+
+                Title: “How We Apologize in Our Class.” Add three bullets for the three steps mentioned above: “I’m
+                sorry for…” “It’s my fault…” “How can I make this right for you?”
+
+                Include two or three relatable examples.
+
+                3. Repair: Using improvisation, model two skits for students (five to seven minutes).
+
+                The first skit should be between you and a student; the second, between two students. The first time
+                that students do it, it may be a little clunky. Make sure to coach as needed, and have them use sentence
+                stems.
+
+                Finally, in support of better relationships, close the lesson with reflection.
+
+                Have kids name the three steps, and ask them which one will be the easiest and hardest for them to
+                apply. Also, ask if they think that receiving apologies might sometimes be too hard and if taking time
+                to cool down might be best. In this case, offer a timed repair window as a class agreement to circle
+                back to when tensions run high (e.g., two minutes, five minutes—whatever they need).
+
+                The Payoff is Worth the Wait
+                Just because students learn how to apologize, it doesn’t mean there won’t be conflict in schools.
+                However, having this skill can increase the chances of resolving conflicts faster, effectively, and with
+                accountability. Remember, our students are still kids, so don’t be overly disappointed when the lessons
+                don’t immediately click with them. We’re planting seeds and imparting a life skill that will protect
+                students’ relationships long after they’ve left our classrooms.
+            </p>
+        </div>
+    </main>
+</body>
+
+</html>
